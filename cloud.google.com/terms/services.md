@@ -38,7 +38,8 @@ Google Cloud Platform Software
 SecOps Services Summary
 Expand all
 SecOps Services Summary
-PREVIOUS VERSIONS (Last modified October 30, 2026)
+PREVIOUS VERSIONS (Last modified November 25, 2026)
+October 30, 2026
 October 21, 2026
 October 12, 2026
 September 30, 2026
@@ -216,7 +217,6 @@ October 3, 2017
 September 25, 2017
 September 13, 2017
 menu
-
 search
 send
 Sign in
